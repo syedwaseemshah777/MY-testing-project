@@ -1,0 +1,1236 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-11T15:44:11.536Z",
+ "datasets": {
+  "settings": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "section": "footprint",
+     "key": "total_divisional_hqs",
+     "value": "11"
+    },
+    {
+     "section": "footprint",
+     "key": "total_districts",
+     "value": "41"
+    },
+    {
+     "section": "footprint",
+     "key": "last_updated",
+     "value": "2026-12-11"
+    },
+    {
+     "section": "positions",
+     "key": "sanctioned_total",
+     "value": "260"
+    },
+    {
+     "section": "positions",
+     "key": "pay_scale_range",
+     "value": "BS 1 to 19"
+    },
+    {
+     "section": "positions",
+     "key": "scope",
+     "value": "Women Development attached offices."
+    },
+    {
+     "section": "positions",
+     "key": "last_updated",
+     "value": "2026-12-11"
+    },
+    {
+     "section": "budget",
+     "key": "lawyer_honorarium_pkr",
+     "value": "5000"
+    },
+    {
+     "section": "budget",
+     "key": "lawyer_sufficiency",
+     "value": "Viewed as insufficient."
+    },
+    {
+     "section": "budget",
+     "key": "lawyer_distress",
+     "value": "Legal aid is extended despite constraints."
+    },
+    {
+     "section": "budget",
+     "key": "law_charges_note",
+     "value": "As reported in the slide."
+    },
+    {
+     "section": "budget",
+     "key": "last_updated",
+     "value": "2026-12-11"
+    },
+    {
+     "section": "psdp",
+     "key": "last_updated",
+     "value": "2026-12-11"
+    },
+    {
+     "section": "sbbwc",
+     "key": "quetta_start_year",
+     "value": "2005"
+    },
+    {
+     "section": "sbbwc",
+     "key": "quetta_end_year",
+     "value": "2021"
+    },
+    {
+     "section": "sbbwc",
+     "key": "quetta_peak_year",
+     "value": "2010"
+    },
+    {
+     "section": "sbbwc",
+     "key": "quetta_peak_cases",
+     "value": "376"
+    },
+    {
+     "section": "sbbwc",
+     "key": "quetta_era_note",
+     "value": "Intake stabilised below 75 cases a year after 2015. One slide quotes 322 cases a year for the surge era and another gives 283.9. The 283.9 figure matches the surge share, so it is used here."
+    },
+    {
+     "section": "sbbwc",
+     "key": "gbv_period",
+     "value": "2023 to 2025"
+    },
+    {
+     "section": "sbbwc",
+     "key": "gbv_growth_pct",
+     "value": "18.4"
+    },
+    {
+     "section": "sbbwc",
+     "key": "sibi_reported_total",
+     "value": "1410"
+    },
+    {
+     "section": "sbbwc",
+     "key": "sibi_trend_note",
+     "value": "Cases surged between 2010 and 2014, then settled at 63 to 81 a year."
+    },
+    {
+     "section": "sbbwc",
+     "key": "sibi_dashboard_period",
+     "value": "Jan 2024 to Oct 2026"
+    },
+    {
+     "section": "sbbwc",
+     "key": "sibi_dashboard_categories",
+     "value": "13"
+    },
+    {
+     "section": "sbbwc",
+     "key": "last_updated",
+     "value": "2026-12-11"
+    },
+    {
+     "section": "ombudsperson",
+     "key": "penalties_imposed",
+     "value": "12"
+    },
+    {
+     "section": "ombudsperson",
+     "key": "penalties_note",
+     "value": "Penalties peaked at 6 in 2020."
+    },
+    {
+     "section": "ombudsperson",
+     "key": "reported_registered",
+     "value": "181"
+    },
+    {
+     "section": "ombudsperson",
+     "key": "reported_disposed",
+     "value": "176"
+    },
+    {
+     "section": "ombudsperson",
+     "key": "last_updated",
+     "value": "2026-12-11"
+    },
+    {
+     "section": "wedp",
+     "key": "districts_covered",
+     "value": "34"
+    },
+    {
+     "section": "wedp",
+     "key": "trades_offered",
+     "value": "18"
+    },
+    {
+     "section": "wedp",
+     "key": "trainee_target",
+     "value": "500"
+    },
+    {
+     "section": "wedp",
+     "key": "incubation_target",
+     "value": "100"
+    },
+    {
+     "section": "wedp",
+     "key": "dropouts_after_day1",
+     "value": "28"
+    },
+    {
+     "section": "wedp",
+     "key": "attendance_flags",
+     "value": "9"
+    },
+    {
+     "section": "wedp",
+     "key": "toolkit_dispatch_month",
+     "value": "July 2026"
+    },
+    {
+     "section": "wedp",
+     "key": "age_note",
+     "value": "Incubation rate as reported in the programme dashboard."
+    },
+    {
+     "section": "wedp",
+     "key": "last_updated",
+     "value": "2026-12-11"
+    },
+    {
+     "section": "fund",
+     "key": "current_year",
+     "value": "2025-26"
+    },
+    {
+     "section": "fund",
+     "key": "allocated_m",
+     "value": "300"
+    },
+    {
+     "section": "fund",
+     "key": "disbursed_m",
+     "value": "280"
+    },
+    {
+     "section": "fund",
+     "key": "next_year",
+     "value": "2026-27"
+    },
+    {
+     "section": "fund",
+     "key": "next_year_new_budget_m",
+     "value": "100"
+    },
+    {
+     "section": "fund",
+     "key": "women_both_tranches",
+     "value": "187"
+    },
+    {
+     "section": "fund",
+     "key": "women_first_tranche_only",
+     "value": "60"
+    },
+    {
+     "section": "fund",
+     "key": "monthly_instalment_pkr",
+     "value": "41000"
+    },
+    {
+     "section": "fund",
+     "key": "first_instalment_date",
+     "value": "2026-12-12"
+    },
+    {
+     "section": "fund",
+     "key": "reported_projection_months",
+     "value": "6"
+    },
+    {
+     "section": "fund",
+     "key": "last_updated",
+     "value": "2026-12-11"
+    },
+    {
+     "section": "helpline",
+     "key": "other_description",
+     "value": "Includes general information inquiries, non-GBV and family disputes, vocational and livelihood referrals, and unspecified or follow-up calls."
+    },
+    {
+     "section": "helpline",
+     "key": "other_trend_note",
+     "value": "Legal Aid reached an all-time high of 246 cases in nine months, and Police and Financial cases both set records."
+    },
+    {
+     "section": "helpline",
+     "key": "last_updated",
+     "value": "2026-12-11"
+    },
+    {
+     "section": "hostels",
+     "key": "allotment",
+     "value": "Under the Balochistan Women Hostels SoPs, 2025."
+    },
+    {
+     "section": "hostels",
+     "key": "purpose",
+     "value": "Economical accommodation for working women and female students."
+    },
+    {
+     "section": "hostels",
+     "key": "last_updated",
+     "value": "2026-12-11"
+    },
+    {
+     "section": "women_bazar",
+     "key": "about",
+     "value": "A first-of-its-kind initiative in Pakistan for women economic empowerment."
+    },
+    {
+     "section": "women_bazar",
+     "key": "allotment",
+     "value": "The Balochistan Women Shops Allotment Policy, 2025 governs shop allotment."
+    },
+    {
+     "section": "women_bazar",
+     "key": "last_updated",
+     "value": "2026-12-11"
+    },
+    {
+     "section": "wbic",
+     "key": "last_updated",
+     "value": "2026-12-11"
+    }
+   ]
+  },
+  "footprint_active_hqs": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "headquarter": "Quetta"
+    },
+    {
+     "headquarter": "Khuzdar"
+    },
+    {
+     "headquarter": "Sibi"
+    },
+    {
+     "headquarter": "Naseerabad"
+    },
+    {
+     "headquarter": "Loralai"
+    },
+    {
+     "headquarter": "Turbat"
+    }
+   ]
+  },
+  "positions": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "status": "Filled",
+     "pay_group": "BS 1 to 15",
+     "posts": 179
+    },
+    {
+     "status": "Filled",
+     "pay_group": "BS 16 and above",
+     "posts": 47
+    },
+    {
+     "status": "Vacant",
+     "pay_group": "BS 1 to 15",
+     "posts": 9
+    },
+    {
+     "status": "Vacant",
+     "pay_group": "BS 16 and above",
+     "posts": 25
+    }
+   ]
+  },
+  "budget_totals": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "fiscal_year": "2025-26",
+     "salaried_m": 358.29,
+     "non_salaried_m": 69.56
+    },
+    {
+     "fiscal_year": "2026-27",
+     "salaried_m": 437.39,
+     "non_salaried_m": 88.17
+    }
+   ]
+  },
+  "budget_offices": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "fiscal_year": "2026-27",
+     "office": "Admin Secretariat",
+     "budget_m": 277.2,
+     "salaried_pct": 79.5,
+     "non_salaried_pct": 20.5
+    },
+    {
+     "fiscal_year": "2026-27",
+     "office": "Ombudsperson Office",
+     "budget_m": 73.5,
+     "salaried_pct": 93,
+     "non_salaried_pct": 7
+    },
+    {
+     "fiscal_year": "2026-27",
+     "office": "SBBWC Quetta",
+     "budget_m": 73.5,
+     "salaried_pct": 93,
+     "non_salaried_pct": 7
+    },
+    {
+     "fiscal_year": "2026-27",
+     "office": "Women Directorate",
+     "budget_m": 44.1,
+     "salaried_pct": 76.8,
+     "non_salaried_pct": 23.2
+    },
+    {
+     "fiscal_year": "2026-27",
+     "office": "SBBWC Sibi",
+     "budget_m": 16.3,
+     "salaried_pct": 88.6,
+     "non_salaried_pct": 11.4
+    },
+    {
+     "fiscal_year": "2026-27",
+     "office": "SBBWC Khuzdar",
+     "budget_m": 14.2,
+     "salaried_pct": 67.7,
+     "non_salaried_pct": 32.3
+    },
+    {
+     "fiscal_year": "2026-27",
+     "office": "5 Regional SBBWCs",
+     "budget_m": 26.6,
+     "salaried_pct": 100,
+     "non_salaried_pct": 0
+    }
+   ]
+  },
+  "budget_law_charges": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "fiscal_year": "2025-26",
+     "centres": "Quetta, Sibi, Khuzdar",
+     "amount_lacs": 3
+    },
+    {
+     "fiscal_year": "2026-27",
+     "centres": "Quetta, Sibi, Khuzdar",
+     "amount_lacs": 2
+    },
+    {
+     "fiscal_year": "2025-26",
+     "centres": "Turbat, Naseerabad, Loralai",
+     "amount_lacs": 0
+    },
+    {
+     "fiscal_year": "2026-27",
+     "centres": "Turbat, Naseerabad, Loralai",
+     "amount_lacs": 0
+    }
+   ]
+  },
+  "psdp_finance": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "fiscal_year": "2025-26",
+     "allocated_m": 378.95,
+     "released_m": 335.54,
+     "expenditure_m": 242,
+     "schemes_completed": 1
+    }
+   ]
+  },
+  "psdp_schemes": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "fiscal_year": "2025-26",
+     "scheme": "Working Women Hostels (Div. HQs)",
+     "approved_cost_m": 600,
+     "schemes_count": 1
+    },
+    {
+     "fiscal_year": "2025-26",
+     "scheme": "Safe Homes (2 districts, Phase-I)",
+     "approved_cost_m": 240,
+     "schemes_count": 1
+    },
+    {
+     "fiscal_year": "2025-26",
+     "scheme": "Divisional Women Centres (3)",
+     "approved_cost_m": 120,
+     "schemes_count": 1
+    },
+    {
+     "fiscal_year": "2025-26",
+     "scheme": "Baby Day Care (6 girls colleges)",
+     "approved_cost_m": 120,
+     "schemes_count": 1
+    },
+    {
+     "fiscal_year": "2025-26",
+     "scheme": "Women Facility Ward & Barracks",
+     "approved_cost_m": 105,
+     "schemes_count": 1
+    },
+    {
+     "fiscal_year": "2025-26",
+     "scheme": "Remaining schemes (combined)",
+     "approved_cost_m": 650,
+     "schemes_count": 9
+    }
+   ]
+  },
+  "psdp_new_schemes": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "fiscal_year": "2026-27",
+     "scheme": "Women Handicraft Centre, Naseerabad",
+     "cost_m": 60
+    },
+    {
+     "fiscal_year": "2026-27",
+     "scheme": "Boundary Wall Complexes, Sibi and Loralai",
+     "cost_m": 54.89
+    },
+    {
+     "fiscal_year": "2026-27",
+     "scheme": "BIC & Women Bazar Solar, Kharan",
+     "cost_m": 5
+    }
+   ]
+  },
+  "sbbwc_quetta_classifications": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "classification": "Miscellaneous",
+     "cases": 898,
+     "derived": "N",
+     "highlight": "N"
+    },
+    {
+     "classification": "Legal Aid",
+     "cases": 306,
+     "derived": "N",
+     "highlight": "N"
+    },
+    {
+     "classification": "Domestic Violence",
+     "cases": 280,
+     "derived": "N",
+     "highlight": "Y"
+    },
+    {
+     "classification": "Property Related",
+     "cases": 273,
+     "derived": "N",
+     "highlight": "N"
+    },
+    {
+     "classification": "Khulla",
+     "cases": 213,
+     "derived": "N",
+     "highlight": "N"
+    },
+    {
+     "classification": "Counseling Cases",
+     "cases": 193,
+     "derived": "N",
+     "highlight": "N"
+    },
+    {
+     "classification": "Unlawful Marriages",
+     "cases": 175,
+     "derived": "N",
+     "highlight": "Y"
+    },
+    {
+     "classification": "Custody of Minor",
+     "cases": 171,
+     "derived": "N",
+     "highlight": "N"
+    },
+    {
+     "classification": "Other (derived)",
+     "cases": 720,
+     "derived": "Y",
+     "highlight": "N"
+    }
+   ]
+  },
+  "sbbwc_quetta_eras": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "era": "Surge era",
+     "start_year": 2006,
+     "end_year": 2012,
+     "avg_per_year": 283.9
+    },
+    {
+     "era": "Recent era",
+     "start_year": 2015,
+     "end_year": 2021,
+     "avg_per_year": 56
+    }
+   ]
+  },
+  "sbbwc_quetta_gbv": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "category": "Domestic Violence",
+     "cases": 580
+    },
+    {
+     "category": "Forced Marriage & Custody",
+     "cases": 342
+    },
+    {
+     "category": "Economic & Property Denial",
+     "cases": 204
+    },
+    {
+     "category": "Harassment & Assault",
+     "cases": 122
+    }
+   ]
+  },
+  "sbbwc_sibi_yearly": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "year": 2007,
+     "cases": 56,
+     "partial": "N"
+    },
+    {
+     "year": 2008,
+     "cases": 54,
+     "partial": "N"
+    },
+    {
+     "year": 2009,
+     "cases": 57,
+     "partial": "N"
+    },
+    {
+     "year": 2010,
+     "cases": 95,
+     "partial": "N"
+    },
+    {
+     "year": 2011,
+     "cases": 90,
+     "partial": "N"
+    },
+    {
+     "year": 2012,
+     "cases": 118,
+     "partial": "N"
+    },
+    {
+     "year": 2013,
+     "cases": 127,
+     "partial": "N"
+    },
+    {
+     "year": 2014,
+     "cases": 106,
+     "partial": "N"
+    },
+    {
+     "year": 2015,
+     "cases": 86,
+     "partial": "N"
+    },
+    {
+     "year": 2016,
+     "cases": 78,
+     "partial": "N"
+    },
+    {
+     "year": 2017,
+     "cases": 75,
+     "partial": "N"
+    },
+    {
+     "year": 2018,
+     "cases": 76,
+     "partial": "N"
+    },
+    {
+     "year": 2019,
+     "cases": 67,
+     "partial": "N"
+    },
+    {
+     "year": 2020,
+     "cases": 63,
+     "partial": "N"
+    },
+    {
+     "year": 2021,
+     "cases": 77,
+     "partial": "N"
+    },
+    {
+     "year": 2022,
+     "cases": 81,
+     "partial": "N"
+    },
+    {
+     "year": 2023,
+     "cases": 74,
+     "partial": "N"
+    },
+    {
+     "year": 2024,
+     "cases": 35,
+     "partial": "Y"
+    }
+   ]
+  },
+  "sbbwc_sibi_services": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "service": "Counseling",
+     "cases": 975,
+     "peak_cases": 108,
+     "peak_years": "2013"
+    },
+    {
+     "service": "Legal Aid",
+     "cases": 455,
+     "peak_cases": 54,
+     "peak_years": "2022"
+    },
+    {
+     "service": "Shelter",
+     "cases": 87,
+     "peak_cases": 15,
+     "peak_years": "2014 and 2015"
+    }
+   ]
+  },
+  "sbbwc_sibi_case_dashboard": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "category": "Domestic violence",
+     "cases": 30
+    },
+    {
+     "category": "Misc (bail, certificates, age)",
+     "cases": 13
+    },
+    {
+     "category": "Family problem",
+     "cases": 10
+    },
+    {
+     "category": "Property related cases",
+     "cases": 6
+    },
+    {
+     "category": "Honor killing",
+     "cases": 3
+    },
+    {
+     "category": "Unlawful marriage",
+     "cases": 2
+    }
+   ]
+  },
+  "ombudsperson_yearly": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "year": 2019,
+     "registered": 15,
+     "disposed": 15
+    },
+    {
+     "year": 2020,
+     "registered": 11,
+     "disposed": 11
+    },
+    {
+     "year": 2021,
+     "registered": 34,
+     "disposed": 34
+    },
+    {
+     "year": 2022,
+     "registered": 39,
+     "disposed": 38
+    },
+    {
+     "year": 2023,
+     "registered": 29,
+     "disposed": 29
+    },
+    {
+     "year": 2024,
+     "registered": 9,
+     "disposed": 9
+    },
+    {
+     "year": 2025,
+     "registered": 36,
+     "disposed": 33
+    },
+    {
+     "year": 2026,
+     "registered": 8,
+     "disposed": 7
+    }
+   ]
+  },
+  "wedp_funnel": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "stage_key": "applicants",
+     "stage": "Total applicants",
+     "count": 1237
+    },
+    {
+     "stage_key": "confirmed",
+     "stage": "Confirmed attending",
+     "count": 616
+    },
+    {
+     "stage_key": "selected",
+     "stage": "Selected trainees",
+     "count": 500
+    },
+    {
+     "stage_key": "toolkits",
+     "stage": "Toolkits provided",
+     "count": 489
+    },
+    {
+     "stage_key": "incubated",
+     "stage": "Incubated founders",
+     "count": 100
+    }
+   ]
+  },
+  "wedp_pipeline": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "stage_key": "selected",
+     "stage": "Selected",
+     "count": 500
+    },
+    {
+     "stage_key": "reserve",
+     "stage": "Reserve pool",
+     "count": 415
+    },
+    {
+     "stage_key": "rejected",
+     "stage": "Rejected",
+     "count": 288
+    },
+    {
+     "stage_key": "dropped",
+     "stage": "Dropped out",
+     "count": 34
+    }
+   ]
+  },
+  "wedp_rejections": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "reason": "Phone-confirmed no-shows",
+     "count": 103,
+     "derived": "N"
+    },
+    {
+     "reason": "Participant declined",
+     "count": 69,
+     "derived": "N"
+    },
+    {
+     "reason": "Eligibility (34 overage, 12 male)",
+     "count": 46,
+     "derived": "N"
+    },
+    {
+     "reason": "Application quality (21 duplicate, 11 no idea)",
+     "count": 32,
+     "derived": "N"
+    },
+    {
+     "reason": "Not itemised (derived)",
+     "count": 38,
+     "derived": "Y"
+    }
+   ]
+  },
+  "wedp_districts": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "district": "Quetta",
+     "applicants": 315,
+     "selected": 124,
+     "toolkits": 124,
+     "incubated": 37
+    },
+    {
+     "district": "Pishin",
+     "applicants": 89,
+     "selected": 40,
+     "toolkits": 40,
+     "incubated": 7
+    },
+    {
+     "district": "Awaran",
+     "applicants": 87,
+     "selected": 14,
+     "toolkits": 3,
+     "incubated": 0
+    },
+    {
+     "district": "Gwadar",
+     "applicants": 75,
+     "selected": 41,
+     "toolkits": 41,
+     "incubated": 4
+    },
+    {
+     "district": "Khuzdar",
+     "applicants": 60,
+     "selected": 38,
+     "toolkits": 38,
+     "incubated": 6
+    },
+    {
+     "district": "Sibi",
+     "applicants": 42,
+     "selected": 32,
+     "toolkits": 32,
+     "incubated": 7
+    },
+    {
+     "district": "Nushki",
+     "applicants": 41,
+     "selected": 34,
+     "toolkits": 34,
+     "incubated": 6
+    },
+    {
+     "district": "Kech (Turbat)",
+     "applicants": 37,
+     "selected": 29,
+     "toolkits": 29,
+     "incubated": 6
+    }
+   ]
+  },
+  "wedp_trades": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "trade": "Beauty & Salon",
+     "applicants": 246,
+     "selected": 109
+    },
+    {
+     "trade": "Tailoring & Stitching",
+     "applicants": 230,
+     "selected": 101
+    },
+    {
+     "trade": "Other trades",
+     "applicants": 168,
+     "selected": 46
+    },
+    {
+     "trade": "Handicrafts",
+     "applicants": 138,
+     "selected": 65
+    },
+    {
+     "trade": "Agriculture & Livestock",
+     "applicants": 94,
+     "selected": 26
+    },
+    {
+     "trade": "Digital Marketing",
+     "applicants": 91,
+     "selected": 39
+    },
+    {
+     "trade": "Food & Catering",
+     "applicants": 53,
+     "selected": 27
+    }
+   ]
+  },
+  "wedp_sectors": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "sector": "Core women-led trades",
+     "short_name": "Core trades",
+     "examples": "beauty, tailoring, handicrafts",
+     "applicants": 614,
+     "selected": 275,
+     "seed_grants": 48
+    },
+    {
+     "sector": "Emerging tech and creative",
+     "short_name": "Emerging trades",
+     "examples": "digital marketing, design, IT",
+     "applicants": 161,
+     "selected": 64,
+     "seed_grants": 11
+    }
+   ]
+  },
+  "wedp_age_groups": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "age_group": "18 to 24",
+     "applicants": 416,
+     "incubation_rate_pct": 10.5
+    },
+    {
+     "age_group": "25 to 34",
+     "applicants": 475,
+     "incubation_rate_pct": 21.5
+    },
+    {
+     "age_group": "35 to 44",
+     "applicants": 250,
+     "incubation_rate_pct": 32.1
+    },
+    {
+     "age_group": "45 to 60",
+     "applicants": 96,
+     "incubation_rate_pct": 21.4
+    }
+   ]
+  },
+  "wedp_toolkit_dispatch": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "period": "2 to 16 July",
+     "toolkits": 251,
+     "days": 15
+    },
+    {
+     "period": "17 to 19 July",
+     "toolkits": 219,
+     "days": 3
+    }
+   ]
+  },
+  "fund_districts": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "district": "Awaran",
+     "women": 97
+    },
+    {
+     "district": "Quetta",
+     "women": 53
+    },
+    {
+     "district": "Other (all)",
+     "women": 51
+    },
+    {
+     "district": "Khuzdar",
+     "women": 13
+    },
+    {
+     "district": "Gwadar",
+     "women": 10
+    },
+    {
+     "district": "Mastung",
+     "women": 8
+    },
+    {
+     "district": "Jaffarabad",
+     "women": 8
+    },
+    {
+     "district": "Dera Bugti",
+     "women": 7
+    }
+   ]
+  },
+  "helpline_yearly": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "year": 2021,
+     "months_covered": 12,
+     "cases": 134,
+     "other_cases": 39
+    },
+    {
+     "year": 2022,
+     "months_covered": 12,
+     "cases": 671,
+     "other_cases": 152
+    },
+    {
+     "year": 2023,
+     "months_covered": 12,
+     "cases": 894,
+     "other_cases": 195
+    },
+    {
+     "year": 2024,
+     "months_covered": 12,
+     "cases": 465,
+     "other_cases": 212
+    },
+    {
+     "year": 2025,
+     "months_covered": 12,
+     "cases": 474,
+     "other_cases": 114
+    },
+    {
+     "year": 2026,
+     "months_covered": 9,
+     "cases": 792,
+     "other_cases": 130
+    }
+   ]
+  },
+  "helpline_categories": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "category": "Other",
+     "cases": 842
+    },
+    {
+     "category": "Legal Aid",
+     "cases": 821
+    },
+    {
+     "category": "Psychosocial",
+     "cases": 681
+    },
+    {
+     "category": "Financial",
+     "cases": 403
+    },
+    {
+     "category": "Medical",
+     "cases": 363
+    },
+    {
+     "category": "Cyber Crime",
+     "cases": 160
+    },
+    {
+     "category": "Police",
+     "cases": 121
+    },
+    {
+     "category": "Shelter",
+     "cases": 39
+    }
+   ]
+  },
+  "women_bazars": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "bazar": "Gwadar",
+     "shops": 14
+    },
+    {
+     "bazar": "Khuzdar",
+     "shops": 14
+    },
+    {
+     "bazar": "Kharan",
+     "shops": 14
+    }
+   ]
+  },
+  "hostels": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "site": "Loralai",
+     "rooms": 48,
+     "suites": 6
+    },
+    {
+     "site": "Kharan",
+     "rooms": 48,
+     "suites": 6
+    },
+    {
+     "site": "Naseerabad",
+     "rooms": 48,
+     "suites": 6
+    },
+    {
+     "site": "Sibi",
+     "rooms": 48,
+     "suites": 6
+    }
+   ]
+  },
+  "wbic_centres": {
+   "updated_at": "2026-12-11T15:44:11.536Z",
+   "rows": [
+    {
+     "district": "Loralai"
+    },
+    {
+     "district": "Kharan"
+    },
+    {
+     "district": "Khuzdar"
+    },
+    {
+     "district": "Gwadar"
+    }
+   ]
+  }
+ }
+}
