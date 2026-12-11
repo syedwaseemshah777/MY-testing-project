@@ -80,7 +80,7 @@
         "properties": { "fiscal_year": { "$ref": "#/$defs/fiscal_year" }, "scheme": { "$ref": "#/$defs/text" }, "cost_m": { "$ref": "#/$defs/money" } } },
       "x-unique": ["fiscal_year", "scheme"]
     },
-    "sbbwc_quetta_classifications": {
+    "sbbwc_quetta_types": {
       "title": "SBBWC Quetta case classifications", "x-tab": "sb",
       "type": "array", "minItems": 1,
       "items": { "type": "object", "required": ["classification", "cases", "derived", "highlight"],

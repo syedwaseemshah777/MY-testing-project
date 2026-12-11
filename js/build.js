@@ -263,7 +263,7 @@ const SECTIONS = {
   },
 
   sbbwc(ds, { S, SN }) {
-    const qc = need(ds, 'sbbwc_quetta_classifications');
+    const qc = need(ds, 'sbbwc_quetta_types');
     const qt = sum(qc, 'cases');
     const sy = SN('sbbwc.quetta_start_year'), ey = SN('sbbwc.quetta_end_year'), years = ey - sy + 1 || 1, avg = qt / years;
     const rate = v => `${v.toFixed(1)} a year, ${(v / 12).toFixed(1)} a month, ${(v / 365).toFixed(2)} a day`;
@@ -535,6 +535,6 @@ export function checks(ds) {
   add('notice', 'footprint_active_hqs', 'Confirm the list of active divisional headquarters and the totals of divisional headquarters and districts.');
   add('notice', 'wedp_age_groups', 'Age-group incubation rates have an unclear denominator in the source and are shown as reported.');
   g('wedp_rejections').filter(r => r.derived === 'Y').forEach(r => add('notice', 'wedp_rejections', `"${r.reason}" (${r.count}) is a balancing figure, not a reported number.`));
-  g('sbbwc_quetta_classifications').filter(r => r.derived === 'Y').forEach(r => add('notice', 'sbbwc_quetta_classifications', `"${r.classification}" (${r.cases}) is a balancing figure, not a reported number.`));
+  g('sbbwc_quetta_types').filter(r => r.derived === 'Y').forEach(r => add('notice', 'sbbwc_quetta_types', `"${r.classification}" (${r.cases}) is a balancing figure, not a reported number.`));
   return out;
 }
