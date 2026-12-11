@@ -1,4 +1,4 @@
-service,cases
-Counseling,975
-Legal Aid,455
-Shelter,87
+service,cases,peak_cases,peak_years
+Counseling,975,108,2013
+Legal Aid,455,54,2022
+Shelter,87,15,2014 and 2015

@@ -1,5 +1,5 @@
-centres_and_year,amount_lacs
-"Quetta, Sibi, Khuzdar: 2025-26",3
-"Quetta, Sibi, Khuzdar: 2026-27",2
-"Turbat, Naseerabad, Loralai: 2025-26",0
-"Turbat, Naseerabad, Loralai: 2026-27",0
+fiscal_year,centres,amount_lacs
+2025-26,"Quetta, Sibi, Khuzdar",3
+2026-27,"Quetta, Sibi, Khuzdar",2
+2025-26,"Turbat, Naseerabad, Loralai",0
+2026-27,"Turbat, Naseerabad, Loralai",0

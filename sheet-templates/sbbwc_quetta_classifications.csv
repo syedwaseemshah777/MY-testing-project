@@ -1,10 +1,10 @@
-classification,cases
-Miscellaneous,898
-Legal Aid,306
-Domestic Violence,280
-Property Related,273
-Khulla,213
-Counseling Cases,193
-Unlawful Marriages,175
-Custody of Minor,171
-Other (derived),720
+classification,cases,derived,highlight
+Miscellaneous,898,N,N
+Legal Aid,306,N,N
+Domestic Violence,280,N,Y
+Property Related,273,N,N
+Khulla,213,N,N
+Counseling Cases,193,N,N
+Unlawful Marriages,175,N,Y
+Custody of Minor,171,N,N
+Other (derived),720,Y,N

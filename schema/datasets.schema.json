@@ -1,0 +1,220 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://syedwaseemshah777.github.io/wdd-data-portal/schema/datasets.schema.json",
+  "title": "WDD Data Portal datasets",
+  "description": "One entry per published Sheet tab (pub_<name>). Each dataset is an array of rows. Column order in the Sheet follows the order of 'properties'. Custom keywords: x-tab is the portal tab that shows the dataset, x-unique lists columns that must not repeat, x-list names a dropdown list in the Sheet's lists tab, x-numeric-keys and x-required-keys apply to the settings dataset.",
+  "schema_version": 1,
+  "$defs": {
+    "yn": { "type": "string", "enum": ["Y", "N"] },
+    "count": { "type": "integer", "minimum": 0 },
+    "money": { "type": "number", "minimum": 0 },
+    "pct": { "type": "number", "minimum": 0, "maximum": 100 },
+    "year": { "type": "integer", "minimum": 2000, "maximum": 2100 },
+    "fiscal_year": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}$" },
+    "text": { "type": "string", "minLength": 1 }
+  },
+  "datasets": {
+    "settings": {
+      "title": "Settings and single figures",
+      "x-tab": "all",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["section", "key", "value"],
+        "properties": { "section": { "$ref": "#/$defs/text" }, "key": { "$ref": "#/$defs/text" }, "value": { "type": "string" } } },
+      "x-unique": ["section", "key"],
+      "x-required-keys": ["footprint.total_divisional_hqs", "footprint.total_districts", "positions.sanctioned_total", "fund.allocated_m", "fund.disbursed_m", "fund.next_year_new_budget_m", "fund.women_both_tranches", "fund.women_first_tranche_only", "fund.monthly_instalment_pkr", "fund.first_instalment_date", "sbbwc.quetta_start_year", "sbbwc.quetta_end_year", "sbbwc.sibi_reported_total", "wedp.trainee_target", "wedp.incubation_target"],
+      "x-numeric-keys": ["footprint.total_divisional_hqs", "footprint.total_districts", "positions.sanctioned_total", "budget.lawyer_honorarium_pkr", "fund.allocated_m", "fund.disbursed_m", "fund.next_year_new_budget_m", "fund.women_both_tranches", "fund.women_first_tranche_only", "fund.monthly_instalment_pkr", "fund.reported_projection_months", "sbbwc.quetta_start_year", "sbbwc.quetta_end_year", "sbbwc.quetta_peak_year", "sbbwc.quetta_peak_cases", "sbbwc.gbv_growth_pct", "sbbwc.sibi_reported_total", "sbbwc.sibi_dashboard_categories", "ombudsperson.penalties_imposed", "ombudsperson.reported_registered", "ombudsperson.reported_disposed", "wedp.districts_covered", "wedp.trades_offered", "wedp.trainee_target", "wedp.incubation_target", "wedp.dropouts_after_day1", "wedp.attendance_flags"],
+      "x-date-keys": ["fund.first_instalment_date", "*.last_updated"]
+    },
+    "footprint_active_hqs": {
+      "title": "Active divisional headquarters", "x-tab": "ft",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["headquarter"], "properties": { "headquarter": { "$ref": "#/$defs/text", "x-list": "districts" } } },
+      "x-unique": ["headquarter"]
+    },
+    "positions": {
+      "title": "Sanctioned posts by status and pay group", "x-tab": "po",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["status", "pay_group", "posts"],
+        "properties": { "status": { "type": "string", "enum": ["Filled", "Vacant"] }, "pay_group": { "$ref": "#/$defs/text", "x-list": "pay_groups" }, "posts": { "$ref": "#/$defs/count" } } },
+      "x-unique": ["status", "pay_group"]
+    },
+    "budget_totals": {
+      "title": "Budget totals by fiscal year", "x-tab": "bu",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["fiscal_year", "salaried_m", "non_salaried_m"],
+        "properties": { "fiscal_year": { "$ref": "#/$defs/fiscal_year" }, "salaried_m": { "$ref": "#/$defs/money" }, "non_salaried_m": { "$ref": "#/$defs/money" } } },
+      "x-unique": ["fiscal_year"]
+    },
+    "budget_offices": {
+      "title": "Budget by office", "x-tab": "bu",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["fiscal_year", "office", "budget_m", "salaried_pct", "non_salaried_pct"],
+        "properties": { "fiscal_year": { "$ref": "#/$defs/fiscal_year" }, "office": { "$ref": "#/$defs/text", "x-list": "offices" }, "budget_m": { "$ref": "#/$defs/money" }, "salaried_pct": { "$ref": "#/$defs/pct" }, "non_salaried_pct": { "$ref": "#/$defs/pct" } } },
+      "x-unique": ["fiscal_year", "office"]
+    },
+    "budget_law_charges": {
+      "title": "SBBWC law charges allocation", "x-tab": "bu",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["fiscal_year", "centres", "amount_lacs"],
+        "properties": { "fiscal_year": { "$ref": "#/$defs/fiscal_year" }, "centres": { "$ref": "#/$defs/text" }, "amount_lacs": { "$ref": "#/$defs/money" } } },
+      "x-unique": ["fiscal_year", "centres"]
+    },
+    "psdp_finance": {
+      "title": "PSDP allocation, release and expenditure", "x-tab": "ps",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["fiscal_year", "allocated_m", "released_m", "expenditure_m", "schemes_completed"],
+        "properties": { "fiscal_year": { "$ref": "#/$defs/fiscal_year" }, "allocated_m": { "$ref": "#/$defs/money" }, "released_m": { "$ref": "#/$defs/money" }, "expenditure_m": { "$ref": "#/$defs/money" }, "schemes_completed": { "$ref": "#/$defs/count" } } },
+      "x-unique": ["fiscal_year"]
+    },
+    "psdp_schemes": {
+      "title": "Ongoing PSDP schemes by approved cost", "x-tab": "ps",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["fiscal_year", "scheme", "approved_cost_m", "schemes_count"],
+        "properties": { "fiscal_year": { "$ref": "#/$defs/fiscal_year" }, "scheme": { "$ref": "#/$defs/text" }, "approved_cost_m": { "$ref": "#/$defs/money" }, "schemes_count": { "type": "integer", "minimum": 1 } } },
+      "x-unique": ["fiscal_year", "scheme"]
+    },
+    "psdp_new_schemes": {
+      "title": "New PSDP schemes approved", "x-tab": "ps",
+      "type": "array", "minItems": 0,
+      "items": { "type": "object", "required": ["fiscal_year", "scheme", "cost_m"],
+        "properties": { "fiscal_year": { "$ref": "#/$defs/fiscal_year" }, "scheme": { "$ref": "#/$defs/text" }, "cost_m": { "$ref": "#/$defs/money" } } },
+      "x-unique": ["fiscal_year", "scheme"]
+    },
+    "sbbwc_quetta_classifications": {
+      "title": "SBBWC Quetta case classifications", "x-tab": "sb",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["classification", "cases", "derived", "highlight"],
+        "properties": { "classification": { "$ref": "#/$defs/text" }, "cases": { "$ref": "#/$defs/count" }, "derived": { "$ref": "#/$defs/yn" }, "highlight": { "$ref": "#/$defs/yn" } } },
+      "x-unique": ["classification"]
+    },
+    "sbbwc_quetta_eras": {
+      "title": "SBBWC Quetta intake by era", "x-tab": "sb",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["era", "start_year", "end_year", "avg_per_year"],
+        "properties": { "era": { "$ref": "#/$defs/text" }, "start_year": { "$ref": "#/$defs/year" }, "end_year": { "$ref": "#/$defs/year" }, "avg_per_year": { "$ref": "#/$defs/money" } } },
+      "x-unique": ["era"]
+    },
+    "sbbwc_quetta_gbv": {
+      "title": "SBBWC Quetta GBV caseload", "x-tab": "sb",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["category", "cases"], "properties": { "category": { "$ref": "#/$defs/text" }, "cases": { "$ref": "#/$defs/count" } } },
+      "x-unique": ["category"]
+    },
+    "sbbwc_sibi_yearly": {
+      "title": "SBBWC Sibi cases per year", "x-tab": "sb",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["year", "cases", "partial"], "properties": { "year": { "$ref": "#/$defs/year" }, "cases": { "$ref": "#/$defs/count" }, "partial": { "$ref": "#/$defs/yn" } } },
+      "x-unique": ["year"]
+    },
+    "sbbwc_sibi_services": {
+      "title": "SBBWC Sibi services", "x-tab": "sb",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["service", "cases", "peak_cases", "peak_years"],
+        "properties": { "service": { "$ref": "#/$defs/text" }, "cases": { "$ref": "#/$defs/count" }, "peak_cases": { "$ref": "#/$defs/count" }, "peak_years": { "$ref": "#/$defs/text" } } },
+      "x-unique": ["service"]
+    },
+    "sbbwc_sibi_case_dashboard": {
+      "title": "SBBWC Sibi case dashboard", "x-tab": "sb",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["category", "cases"], "properties": { "category": { "$ref": "#/$defs/text" }, "cases": { "$ref": "#/$defs/count" } } },
+      "x-unique": ["category"]
+    },
+    "ombudsperson_yearly": {
+      "title": "Ombudsperson cases per year", "x-tab": "om",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["year", "registered", "disposed"], "properties": { "year": { "$ref": "#/$defs/year" }, "registered": { "$ref": "#/$defs/count" }, "disposed": { "$ref": "#/$defs/count" } } },
+      "x-unique": ["year"]
+    },
+    "wedp_funnel": {
+      "title": "WEDP conversion funnel", "x-tab": "wd",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["stage_key", "stage", "count"],
+        "properties": { "stage_key": { "type": "string", "enum": ["applicants", "confirmed", "selected", "toolkits", "incubated"] }, "stage": { "$ref": "#/$defs/text" }, "count": { "$ref": "#/$defs/count" } } },
+      "x-unique": ["stage_key"], "x-required-values": { "stage_key": ["applicants", "selected", "toolkits", "incubated"] }
+    },
+    "wedp_pipeline": {
+      "title": "WEDP applicant pipeline", "x-tab": "wd",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["stage_key", "stage", "count"],
+        "properties": { "stage_key": { "type": "string", "enum": ["selected", "reserve", "rejected", "dropped"] }, "stage": { "$ref": "#/$defs/text" }, "count": { "$ref": "#/$defs/count" } } },
+      "x-unique": ["stage_key"]
+    },
+    "wedp_rejections": {
+      "title": "WEDP reasons for rejection", "x-tab": "wd",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["reason", "count", "derived"], "properties": { "reason": { "$ref": "#/$defs/text" }, "count": { "$ref": "#/$defs/count" }, "derived": { "$ref": "#/$defs/yn" } } },
+      "x-unique": ["reason"]
+    },
+    "wedp_districts": {
+      "title": "WEDP results by district", "x-tab": "wd",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["district", "applicants", "selected", "toolkits", "incubated"],
+        "properties": { "district": { "$ref": "#/$defs/text", "x-list": "districts" }, "applicants": { "$ref": "#/$defs/count" }, "selected": { "$ref": "#/$defs/count" }, "toolkits": { "$ref": "#/$defs/count" }, "incubated": { "$ref": "#/$defs/count" } } },
+      "x-unique": ["district"]
+    },
+    "wedp_trades": {
+      "title": "WEDP trades", "x-tab": "wd",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["trade", "applicants", "selected"], "properties": { "trade": { "$ref": "#/$defs/text" }, "applicants": { "$ref": "#/$defs/count" }, "selected": { "$ref": "#/$defs/count" } } },
+      "x-unique": ["trade"]
+    },
+    "wedp_sectors": {
+      "title": "WEDP traditional and digital trades", "x-tab": "wd",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["sector", "short_name", "examples", "applicants", "selected", "seed_grants"],
+        "properties": { "sector": { "$ref": "#/$defs/text" }, "short_name": { "$ref": "#/$defs/text" }, "examples": { "type": "string" }, "applicants": { "$ref": "#/$defs/count" }, "selected": { "$ref": "#/$defs/count" }, "seed_grants": { "$ref": "#/$defs/count" } } },
+      "x-unique": ["sector"]
+    },
+    "wedp_age_groups": {
+      "title": "WEDP age groups", "x-tab": "wd",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["age_group", "applicants", "incubation_rate_pct"],
+        "properties": { "age_group": { "$ref": "#/$defs/text" }, "applicants": { "$ref": "#/$defs/count" }, "incubation_rate_pct": { "$ref": "#/$defs/pct" } } },
+      "x-unique": ["age_group"]
+    },
+    "wedp_toolkit_dispatch": {
+      "title": "WEDP toolkit dispatch", "x-tab": "wd",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["period", "toolkits", "days"],
+        "properties": { "period": { "$ref": "#/$defs/text" }, "toolkits": { "$ref": "#/$defs/count" }, "days": { "type": "integer", "minimum": 1 } } },
+      "x-unique": ["period"]
+    },
+    "fund_districts": {
+      "title": "Women Economic Empowerment Fund beneficiaries by district", "x-tab": "en",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["district", "women"], "properties": { "district": { "$ref": "#/$defs/text", "x-list": "districts" }, "women": { "$ref": "#/$defs/count" } } },
+      "x-unique": ["district"]
+    },
+    "helpline_yearly": {
+      "title": "Helpline 1089 cases per year", "x-tab": "hl",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["year", "months_covered", "cases", "other_cases"],
+        "properties": { "year": { "$ref": "#/$defs/year" }, "months_covered": { "type": "integer", "minimum": 1, "maximum": 12 }, "cases": { "$ref": "#/$defs/count" }, "other_cases": { "$ref": "#/$defs/count" } } },
+      "x-unique": ["year"]
+    },
+    "helpline_categories": {
+      "title": "Helpline 1089 cases by category", "x-tab": "hl",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["category", "cases"], "properties": { "category": { "$ref": "#/$defs/text", "x-list": "helpline_categories" }, "cases": { "$ref": "#/$defs/count" } } },
+      "x-unique": ["category"]
+    },
+    "women_bazars": {
+      "title": "Women bazars", "x-tab": "wz",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["bazar", "shops"], "properties": { "bazar": { "$ref": "#/$defs/text", "x-list": "districts" }, "shops": { "$ref": "#/$defs/count" } } },
+      "x-unique": ["bazar"]
+    },
+    "hostels": {
+      "title": "Working women hostels", "x-tab": "ho",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["site", "rooms", "suites"], "properties": { "site": { "$ref": "#/$defs/text", "x-list": "districts" }, "rooms": { "$ref": "#/$defs/count" }, "suites": { "$ref": "#/$defs/count" } } },
+      "x-unique": ["site"]
+    },
+    "wbic_centres": {
+      "title": "Women Business Incubation Centres", "x-tab": "wb",
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["district"], "properties": { "district": { "$ref": "#/$defs/text", "x-list": "districts" } } },
+      "x-unique": ["district"]
+    }
+  }
+}

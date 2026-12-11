@@ -1,0 +1,61 @@
+section,key,value,description
+footprint,total_divisional_hqs,11,All divisional headquarters in the province
+footprint,total_districts,41,All districts in the province
+footprint,last_updated,2026-12-11,Date this section's figures were last checked (YYYY-MM-DD)
+positions,sanctioned_total,260,Reported total of sanctioned posts. The rows in the positions tab must add up to this.
+positions,pay_scale_range,BS 1 to 19,Pay scales covered
+positions,scope,Women Development attached offices.,Subtitle under the posts chart
+positions,last_updated,2026-12-11,Date this section's figures were last checked
+budget,lawyer_honorarium_pkr,5000,Volunteer lawyer honorarium per case (Rs.)
+budget,lawyer_sufficiency,Viewed as insufficient.,Sufficiency assessment text
+budget,lawyer_distress,Legal aid is extended despite constraints.,Women in distress text
+budget,law_charges_note,As reported in the slide.,Subtitle under the law charges chart
+budget,last_updated,2026-12-11,Date this section's figures were last checked
+psdp,last_updated,2026-12-11,Date this section's figures were last checked
+sbbwc,quetta_start_year,2005,First year of Quetta records
+sbbwc,quetta_end_year,2021,Last year of Quetta records
+sbbwc,quetta_peak_year,2010,Year of highest Quetta intake (no yearly Quetta table exists)
+sbbwc,quetta_peak_cases,376,Cases in the Quetta peak year
+sbbwc,quetta_era_note,"Intake stabilised below 75 cases a year after 2015. One slide quotes 322 cases a year for the surge era and another gives 283.9. The 283.9 figure matches the surge share, so it is used here.",Note under Intake by era
+sbbwc,gbv_period,2023 to 2025,Period of the Quetta GBV caseload
+sbbwc,gbv_growth_pct,18.4,Three-year intake growth as reported (%). Cannot be calculated from the data given.
+sbbwc,sibi_reported_total,1410,Reported Sibi total. The yearly Sibi rows should add up to this.
+sbbwc,sibi_trend_note,"Cases surged between 2010 and 2014, then settled at 63 to 81 a year.",Note under Sibi annual case volume
+sbbwc,sibi_dashboard_period,Jan 2024 to Oct 2026,Period of the Sibi case dashboard
+sbbwc,sibi_dashboard_categories,13,Number of categories on the Sibi case dashboard form
+sbbwc,last_updated,2026-12-11,Date this section's figures were last checked
+ombudsperson,penalties_imposed,12,Total penalties imposed
+ombudsperson,penalties_note,Penalties peaked at 6 in 2020.,Penalties by year are not in the data
+ombudsperson,reported_registered,181,Reported cumulative registered cases. The yearly rows should add up to this.
+ombudsperson,reported_disposed,176,Reported cumulative disposed cases. The yearly rows should add up to this.
+ombudsperson,last_updated,2026-12-11,Date this section's figures were last checked
+wedp,districts_covered,34,Districts that sent applications
+wedp,trades_offered,18,Trades offered
+wedp,trainee_target,500,Target number of trainees
+wedp,incubation_target,100,Seed-grant (incubation) target
+wedp,dropouts_after_day1,28,Dropped-out trainees who left after Day 1
+wedp,attendance_flags,9,Attendance call flags still to reconcile for toolkit recipients
+wedp,toolkit_dispatch_month,July 2026,Month in the toolkit dispatch heading
+wedp,age_note,Incubation rate as reported in the programme dashboard.,Subtitle under the age groups chart
+wedp,last_updated,2026-12-11,Date this section's figures were last checked
+fund,current_year,2025-26,Fiscal year of the allocation
+fund,allocated_m,300,Allocation for the current year (Rs. million)
+fund,disbursed_m,280,Disbursed in the current year (Rs. million). Carryover is allocated minus disbursed.
+fund,next_year,2026-27,Next fiscal year
+fund,next_year_new_budget_m,100,New budget for the next year (Rs. million)
+fund,women_both_tranches,187,Women who received both tranches (they repay)
+fund,women_first_tranche_only,60,Women who received only the first tranche
+fund,monthly_instalment_pkr,41000,Monthly instalment per woman (Rs.)
+fund,first_instalment_date,2026-12-12,Date the first instalment is due (YYYY-MM-DD)
+fund,reported_projection_months,6,Months covered by the reported recovery projection
+fund,last_updated,2026-12-11,Date this section's figures were last checked
+helpline,other_description,"Includes general information inquiries, non-GBV and family disputes, vocational and livelihood referrals, and unspecified or follow-up calls.",Subtitle under the Other cases chart
+helpline,other_trend_note,"Legal Aid reached an all-time high of 246 cases in nine months, and Police and Financial cases both set records.",Category-by-year figures are not in the data
+helpline,last_updated,2026-12-11,Date this section's figures were last checked
+hostels,allotment,"Under the Balochistan Women Hostels SoPs, 2025.",Allotment text
+hostels,purpose,Economical accommodation for working women and female students.,Purpose text
+hostels,last_updated,2026-12-11,Date this section's figures were last checked
+women_bazar,about,A first-of-its-kind initiative in Pakistan for women economic empowerment.,About text
+women_bazar,allotment,"The Balochistan Women Shops Allotment Policy, 2025 governs shop allotment.",Allotment text
+women_bazar,last_updated,2026-12-11,Date this section's figures were last checked
+wbic,last_updated,2026-12-11,Date this section's figures were last checked

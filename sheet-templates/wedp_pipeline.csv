@@ -1,5 +1,5 @@
-stage,count
-Selected,500
-Reserve pool,415
-Rejected,288
-Dropped out,34
+stage_key,stage,count
+selected,Selected,500
+reserve,Reserve pool,415
+rejected,Rejected,288
+dropped,Dropped out,34

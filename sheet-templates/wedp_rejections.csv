@@ -1,6 +1,6 @@
-reason,count
-Phone-confirmed no-shows,103
-Participant declined,69
-"Eligibility (34 overage, 12 male)",46
-"Application quality (21 duplicate, 11 no idea)",32
-Not itemised (derived),38
+reason,count,derived
+Phone-confirmed no-shows,103,N
+Participant declined,69,N
+"Eligibility (34 overage, 12 male)",46,N
+"Application quality (21 duplicate, 11 no idea)",32,N
+Not itemised (derived),38,Y

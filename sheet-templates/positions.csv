@@ -1,5 +1,5 @@
-category,posts
-"Filled, BS 1 to 15",179
-"Filled, BS 16 and above",47
-"Vacant, BS 1 to 15",9
-"Vacant, BS 16 and above",25
+status,pay_group,posts
+Filled,BS 1 to 15,179
+Filled,BS 16 and above,47
+Vacant,BS 1 to 15,9
+Vacant,BS 16 and above,25
