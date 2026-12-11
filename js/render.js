@@ -215,8 +215,8 @@ export const TABS = {
       const { sk, sd } = ui.wd;
       const needle = (ui.wd.q || '').trim().toLowerCase();
       const rows = DS.filter(d => !needle || d.n.toLowerCase().includes(needle)).sort((x, y) => (typeof x[sk] === 'string' ? x[sk].localeCompare(y[sk]) : x[sk] - y[sk]) * sd);
-      $('#tb').innerHTML = '<caption class="sr">WEDP results by district</caption><tr>' + HD.map(h => `<th scope="col" tabindex=0 data-k="${h[1]}" aria-sort="${sk === h[1] ? (sd < 0 ? 'descending' : 'ascending') : 'none'}">${h[0]}${sk === h[1] ? (sd < 0 ? ' ▼' : ' ▲') : ''}</th>`).join('') + '</tr>' +
-        (rows.length ? rows.map(d => `<tr${pick === d ? ' class="hit"' : ''}><td>${esc(d.n)}</td><td>${f(d.a)}</td><td>${f(d.s)}</td><td><span class="pill">${d.r.toFixed(1)}%</span></td><td>${f(d.t)}</td><td>${f(d.i)}</td></tr>`).join('') : `<tr><td colspan="6">No district matches "${esc(ui.wd.q)}". Clear the search to see all districts.</td></tr>`);
+      $('#tb').innerHTML = '<caption class="sr">WEDP results by district</caption><thead><tr>' + HD.map(h => `<th scope="col" tabindex=0 data-k="${h[1]}" aria-sort="${sk === h[1] ? (sd < 0 ? 'descending' : 'ascending') : 'none'}">${h[0]}${sk === h[1] ? (sd < 0 ? ' ▼' : ' ▲') : ''}</th>`).join('') + '</tr></thead><tbody>' +
+        (rows.length ? rows.map(d => `<tr${pick === d ? ' class="hit"' : ''}><td>${esc(d.n)}</td><td>${f(d.a)}</td><td>${f(d.s)}</td><td><span class="pill">${d.r.toFixed(1)}%</span></td><td>${f(d.t)}</td><td>${f(d.i)}</td></tr>`).join('') : `<tr><td colspan="6">No district matches "${esc(ui.wd.q)}". Clear the search to see all districts.</td></tr>`) + '</tbody>';
     };
     $('#tb').onclick = e => { const h = e.target.closest('th'); if (!h) return; ui.wd.sd = ui.wd.sk === h.dataset.k ? -ui.wd.sd : -1; ui.wd.sk = h.dataset.k; tbl(); };
     $('#tb').onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.target.click(); } };

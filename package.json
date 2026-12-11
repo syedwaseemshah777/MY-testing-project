@@ -1,1 +1,18 @@
-{"type":"module","private":true}
+{
+  "name": "wdd-data-portal",
+  "private": true,
+  "type": "module",
+  "description": "Women Development Department Data Portal, Government of Balochistan. The site itself needs no build step; these scripts are for tests and data tools.",
+  "scripts": {
+    "start": "node tools/serve.mjs 8000",
+    "snapshot": "node tools/build_snapshot.mjs",
+    "snapshot:seed": "node tools/build_snapshot.mjs --from-dir sheet-templates",
+    "template": "python tools/make_template.py",
+    "test": "npm run test:unit && npm run test:e2e",
+    "test:unit": "node --test tests/unit/",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0"
+  }
+}
