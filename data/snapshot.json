@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T15:44:11.536Z",
+ "generated_at": "2026-12-16T11:56:28.822Z",
  "datasets": {
   "settings": {
    "updated_at": "2026-12-11T15:44:11.536Z",
@@ -356,7 +356,7 @@
    ]
   },
   "budget_totals": {
-   "updated_at": "2026-12-11T15:44:11.536Z",
+   "updated_at": "2026-12-16T11:56:28.822Z",
    "rows": [
     {
      "fiscal_year": "2025-26",
@@ -365,7 +365,7 @@
     },
     {
      "fiscal_year": "2026-27",
-     "salaried_m": 437.39,
+     "salaried_m": 1000,
      "non_salaried_m": 88.17
     }
    ]
