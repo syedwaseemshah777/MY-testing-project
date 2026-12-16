@@ -4,7 +4,6 @@
   "published_id": "2PACX-1vTMSSJtCAcFnQVyuotZl3kLteuGaMJeMM588yM7madbSsneEBytQiUgKGxsgil5APyCQ5taDn7LXxue",
   "url_template": "https://docs.google.com/spreadsheets/d/e/{published_id}/pub?gid={gid}&single=true&output=csv",
   "datasets": {
-    {
   "settings": {
     "gid": "474261664"
   },
@@ -95,6 +94,5 @@
   "wbic_centres": {
     "gid": "1020134951"
   }
-}
   }
 }
