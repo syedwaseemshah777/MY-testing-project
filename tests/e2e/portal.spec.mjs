@@ -106,6 +106,7 @@ test('with no live connection the saved copy is shown', async ({ page }) => {
 });
 
 test('if nothing at all can be loaded, a clear message is shown instead of blank charts', async ({ page }) => {
+  await page.route('**/config/sources.json', r => r.fulfill({ json: { datasets: {} } }));
   await page.route('**/data/snapshot.json', r => r.fulfill({ status: 404, body: '' }));
   await page.goto('/');
   await expect(page.locator('#banner')).toContainText('The data could not be loaded');
