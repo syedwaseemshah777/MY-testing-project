@@ -1,38 +1,100 @@
 {
   "schema_version": 1,
   "about": "Where the portal reads each dataset. Fill in published_id and each gid after publishing the pub_ tabs (see docs/SHEETS_CONNECTION.md). A dataset with an empty gid and no url is read from data/snapshot.json only. To point one dataset somewhere else, give it a full \"url\" instead of a gid.",
-  "published_id": "",
+  "published_id": "2PACX-1vTMSSJtCAcFnQVyuotZl3kLteuGaMJeMM588yM7madbSsneEBytQiUgKGxsgil5APyCQ5taDn7LXxue",
   "url_template": "https://docs.google.com/spreadsheets/d/e/{published_id}/pub?gid={gid}&single=true&output=csv",
   "datasets": {
-    "settings": { "gid": "" },
-    "footprint_active_hqs": { "gid": "" },
-    "positions": { "gid": "" },
-    "budget_totals": { "gid": "" },
-    "budget_offices": { "gid": "" },
-    "budget_law_charges": { "gid": "" },
-    "psdp_finance": { "gid": "" },
-    "psdp_schemes": { "gid": "" },
-    "psdp_new_schemes": { "gid": "" },
-    "sbbwc_quetta_types": { "gid": "" },
-    "sbbwc_quetta_eras": { "gid": "" },
-    "sbbwc_quetta_gbv": { "gid": "" },
-    "sbbwc_sibi_yearly": { "gid": "" },
-    "sbbwc_sibi_services": { "gid": "" },
-    "sbbwc_sibi_case_dashboard": { "gid": "" },
-    "ombudsperson_yearly": { "gid": "" },
-    "wedp_funnel": { "gid": "" },
-    "wedp_pipeline": { "gid": "" },
-    "wedp_rejections": { "gid": "" },
-    "wedp_districts": { "gid": "" },
-    "wedp_trades": { "gid": "" },
-    "wedp_sectors": { "gid": "" },
-    "wedp_age_groups": { "gid": "" },
-    "wedp_toolkit_dispatch": { "gid": "" },
-    "fund_districts": { "gid": "" },
-    "helpline_yearly": { "gid": "" },
-    "helpline_categories": { "gid": "" },
-    "women_bazars": { "gid": "" },
-    "hostels": { "gid": "" },
-    "wbic_centres": { "gid": "" }
+    {
+  "settings": {
+    "gid": "474261664"
+  },
+  "footprint_active_hqs": {
+    "gid": "657107514"
+  },
+  "positions": {
+    "gid": "912739364"
+  },
+  "budget_totals": {
+    "gid": "1337599707"
+  },
+  "budget_offices": {
+    "gid": "1395057264"
+  },
+  "budget_law_charges": {
+    "gid": "1787874630"
+  },
+  "psdp_finance": {
+    "gid": "971613837"
+  },
+  "psdp_schemes": {
+    "gid": "1697531547"
+  },
+  "psdp_new_schemes": {
+    "gid": "1378644420"
+  },
+  "sbbwc_quetta_types": {
+    "gid": "1681374354"
+  },
+  "sbbwc_quetta_eras": {
+    "gid": "472386593"
+  },
+  "sbbwc_quetta_gbv": {
+    "gid": "2111495795"
+  },
+  "sbbwc_sibi_yearly": {
+    "gid": "513352257"
+  },
+  "sbbwc_sibi_services": {
+    "gid": "2010516153"
+  },
+  "sbbwc_sibi_case_dashboard": {
+    "gid": "1012393431"
+  },
+  "ombudsperson_yearly": {
+    "gid": "1503830905"
+  },
+  "wedp_funnel": {
+    "gid": "755782602"
+  },
+  "wedp_pipeline": {
+    "gid": "1440647402"
+  },
+  "wedp_rejections": {
+    "gid": "283911358"
+  },
+  "wedp_districts": {
+    "gid": "1957805382"
+  },
+  "wedp_trades": {
+    "gid": "1208967932"
+  },
+  "wedp_sectors": {
+    "gid": "59584349"
+  },
+  "wedp_age_groups": {
+    "gid": "1518906029"
+  },
+  "wedp_toolkit_dispatch": {
+    "gid": "490712658"
+  },
+  "fund_districts": {
+    "gid": "1460539621"
+  },
+  "helpline_yearly": {
+    "gid": "536741038"
+  },
+  "helpline_categories": {
+    "gid": "446673559"
+  },
+  "women_bazars": {
+    "gid": "496712587"
+  },
+  "hostels": {
+    "gid": "1949887397"
+  },
+  "wbic_centres": {
+    "gid": "1020134951"
+  }
+}
   }
 }
